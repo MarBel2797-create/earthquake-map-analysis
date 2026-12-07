@@ -30,8 +30,11 @@ python earthquake_map.py
 
 3. Откройте файл `earthquakes_map.html` в любом браузере, чтобы увидеть интерактивную карту.
 
-## 🌐 Живая карта
-🔗 [Открыть интерактивную карту](https://github.com/MarBel2797-create/earthquake-map-analysis/)/blob/main/earthquakes_map.html)
+## 🗺️ Визуализация карты
+
+*Ниже представлен скриншот интерактивной карты, сгенерированной скриптом (файл `earthquakes_map.html`):*
+
+![Карта землетрясений](map_screenshot.png)
 
 ## 📂 Источник данных
 [USGS Earthquake Hazards Program](https://earthquake.usgs.gov/earthquakes/feed/v1.0/geojson.php)
